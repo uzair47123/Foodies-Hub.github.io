@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Order Status - Foodies Hub</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Leaflet CSS -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css"/>
+
+  <!-- Animate.css -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+
+  <!-- QRCode.js -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+
+  <style>
+    body {
+      background: linear-gradient(135deg, #0d0d0d, #1a1a1a);
+      color: #fff;
+      font-family: 'Poppins', sans-serif;
+    }
+    .status-card {
+      background: rgba(20,20,20,0.95);
+      border: 2px solid #00ffcc;
+      border-radius: 20px;
+      padding: 30px;
+      box-shadow: 0 0 25px #00ffcc, inset 0 0 10px rgba(0,255,200,0.3);
+    }
+    .neon-text {
+      color: #00ffcc;
+      text-shadow: 0 0 10px #00ffcc, 0 0 20px #00ffcc, 0 0 30px #00cc99;
+    }
+    #map {
+      height: 300px;
+      border-radius: 15px;
+      margin-top: 20px;
+      box-shadow: 0 0 20px #00ffcc;
+    }
+    .steps {
+      display: flex;
+      justify-content: space-between;
+      margin: 20px 0;
+    }
+    .step {
+      flex: 1;
+      text-align: center;
+      font-size: 14px;
+      color: #aaa;
+      position: relative;
+    }
+    .step.active {
+      color: #00ffcc;
+      font-weight: bold;
+      text-shadow: 0 0 10px #00ffcc;
+    }
+    .progress {
+      height: 12px;
+      border-radius: 20px;
+      margin-bottom: 20px;
+      background-color: #333;
+      box-shadow: inset 0 0 10px rgba(0,255,200,0.3);
+    }
+    .progress-bar {
+      background: linear-gradient(90deg, #00ffcc, #00cc99);
+      box-shadow: 0 0 15px #00ffcc;
+      transition: width 1s ease-in-out;
+    }
+    .delivery-info {
+      background: rgba(0,0,0,0.6);
+      padding: 15px;
+      border-radius: 12px;
+      margin-top: 15px;
+      box-shadow: 0 0 10px #00ffcc;
+    }
+    .rider-avatar {
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      border: 2px solid #00ffcc;
+      margin-bottom: 10px;
+    }
+    .btn-neon {
+      background: #00ffcc;
+      color: #000;
+      font-weight: bold;
+      border-radius: 30px;
+      padding: 10px 20px;
+      transition: all 0.3s;
+    }
+    .btn-neon:hover {
+      background: #00cc99;
+      color: #fff;
+      box-shadow: 0 0 15px #00ffcc;
+    }
+    footer {
+      margin-top: 40px;
+      text-align: center;
+      padding: 20px;
+      background: #000;
+      color: #aaa;
+      box-shadow: 0 -2px 15px rgba(0,255,200,0.3);
+    }
+    #qrcode {
+      margin: 15px auto;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container py-5">
+    <div class="status-card text-center animate__animated animate__fadeInUp">
+      <h2 class="neon-text mb-3">🚚 Order Tracking</h2>
+      <p class="fs-5">Estimated Delivery: <b id="timer">30:00</b></p>
+      <p>Tracking ID: <b id="orderId"></b></p>
+      <p>Delivery OTP: <b id="otp"></b></p>
+
+      <!-- Progress Bar -->
+      <div class="progress">
+        <div id="progressBar" class="progress-bar" role="progressbar" style="width: 10%;"></div>
+      </div>
+
+      <!-- Multi-step Tracker -->
+      <div class="steps">
+        <div id="step1" class="step active">👨‍🍳 Cooking</div>
+        <div id="step2" class="step">📦 Packing</div>
+        <div id="step3" class="step">🚴 Delivery</div>
+        <div id="step4" class="step">✅ Delivered</div>
+      </div>
+
+      <!-- Map -->
+      <div id="map"></div>
+
+      <!-- Delivery Info -->
+      <div class="delivery-info mt-3">
+        <img src="https://i.pravatar.cc/60" alt="Rider" class="rider-avatar">
+        <p><b>Rider:</b> Ali Khan 🚴 ⭐⭐⭐⭐☆</p>
+        <p><b>Contact:</b> 0300-1234567</p>
+        <p><b>Status:</b> <span id="statusText">Cooking</span></p>
+        <p><b>Distance:</b> <span id="distance">0.0</span> km | <b>Speed:</b> <span id="speed">0</span> km/h</p>
+      </div>
+
+      <!-- QR Code -->
+      <div id="qrcode"></div>
+
+      <button class="btn btn-neon mt-3" onclick="support()">💬 Contact Support</button>
+      <a href="https://wa.me/923001234567" target="_blank" class="btn btn-neon mt-3">💬 WhatsApp Rider</a>
+    </div>
+  </div>
+
+  <footer>
+    © 2025 Foodies Hub | Track your meal in real-time 🍕🍔🌮
+  </footer>
+
+  <!-- Leaflet JS -->
+  <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+
+  <!-- SweetAlert2 -->
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+  <!-- Notification Sound -->
+  <audio id="notifySound" src="https://actions.google.com/sounds/v1/alarms/beep_short.ogg"></audio>
+
+  <script>
+    let timeLeft = 30 * 60; // 30 min in seconds
+    const timerEl = document.getElementById("timer");
+    const statusText = document.getElementById("statusText");
+    const progressBar = document.getElementById("progressBar");
+    const sound = document.getElementById("notifySound");
+
+    // Generate Order ID & OTP
+    document.getElementById("orderId").textContent = "FD-" + Math.floor(Math.random() * 100000);
+    document.getElementById("otp").textContent = Math.floor(1000 + Math.random() * 9000);
+
+    // QR Code
+    new QRCode(document.getElementById("qrcode"), {
+      text: "Order ID: " + document.getElementById("orderId").textContent,
+      width: 100,
+      height: 100,
+      colorDark : "#00ffcc",
+      colorLight : "#000",
+      correctLevel : QRCode.CorrectLevel.H
+    });
+
+    // Steps
+    const steps = [
+      document.getElementById("step1"),
+      document.getElementById("step2"),
+      document.getElementById("step3"),
+      document.getElementById("step4")
+    ];
+
+    function setStep(index, text, progress) {
+      steps.forEach((s, i) => s.classList.toggle("active", i === index));
+      statusText.textContent = text;
+      progressBar.style.width = progress + "%";
+      sound.play();
+    }
+
+    // Timer
+    const countdown = setInterval(() => {
+      timeLeft--;
+      const mins = Math.floor(timeLeft / 60);
+      const secs = timeLeft % 60;
+      timerEl.textContent = `${mins}:${secs < 10 ? "0" : ""}${secs}`;
+
+      if (timeLeft > 20*60) {
+        setStep(0, "Cooking", 20);
+      } else if (timeLeft > 15*60) {
+        setStep(1, "Packing", 50);
+      } else if (timeLeft > 5*60) {
+        setStep(2, "On Delivery", 80);
+      } else if (timeLeft > 0) {
+        setStep(2, "Almost There", 90);
+      } else {
+        clearInterval(countdown);
+        setStep(3, "Delivered", 100);
+        Swal.fire({
+          icon: "success",
+          title: "Order Delivered!",
+          text: "Enjoy your meal 😋",
+          confirmButtonColor: "#00ffcc",
+          background: "#111",
+          color: "#fff"
+        });
+      }
+    }, 1000);
+
+    // Map Init
+    const map = L.map('map').setView([31.5204, 74.3587], 13);
+    L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+      attribution: '&copy; OpenStreetMap contributors'
+    }).addTo(map);
+
+    // Rider Marker
+    const riderIcon = L.divIcon({ html: "🚴", className: "", iconSize: [30,30] });
+    let riderLat = 31.5204;
+    let riderLng = 74.3587;
+    const marker = L.marker([riderLat, riderLng], {icon: riderIcon}).addTo(map);
+
+    // Rider Simulation
+    let lastLat = riderLat, lastLng = riderLng;
+    setInterval(() => {
+      if (timeLeft > 0 && timeLeft <= 15*60) {
+        lastLat = riderLat;
+        lastLng = riderLng;
+        riderLat += (Math.random() - 0.5) * 0.005;
+        riderLng += (Math.random() - 0.5) * 0.005;
+        marker.setLatLng([riderLat, riderLng]);
+        map.panTo([riderLat, riderLng]);
+
+        // Calculate distance & speed
+        const distance = Math.sqrt(Math.pow(riderLat-lastLat,2) + Math.pow(riderLng-lastLng,2)) * 111; // rough km
+        document.getElementById("distance").textContent = (parseFloat(document.getElementById("distance").textContent) + distance).toFixed(2);
+        document.getElementById("speed").textContent = (distance*60/5).toFixed(1);
+      }
+    }, 5000);
+
+    // Support
+    function support() {
+      Swal.fire({
+        icon: "info",
+        title: "Contact Support",
+        html: "📞 Call: <b>042-1234567</b><br>💬 WhatsApp: <b>0300-1234567</b>",
+        confirmButtonColor: "#00ffcc",
+        background: "#111",
+        color: "#fff"
+      });
+    }
+  </script>
+</body>
+</html>

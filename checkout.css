@@ -1,0 +1,144 @@
+/* ===== Global Styles ===== */
+body {
+  font-family: "Poppins", sans-serif;
+  background: radial-gradient(circle at top, #0d0d0d, #000);
+  color: #fff;
+  overflow-x: hidden;
+}
+
+/* Neon Text Gradient */
+.text-gradient {
+  background: linear-gradient(90deg, #ff00ff, #00f7ff, #ffea00);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: neonFlow 3s infinite linear;
+}
+
+/* Glowing Navbar */
+.neon-navbar {
+  background: rgba(0, 0, 0, 0.7);
+  backdrop-filter: blur(10px);
+  border-bottom: 2px solid rgba(255, 0, 255, 0.6);
+  box-shadow: 0px 0px 20px rgba(255, 0, 255, 0.5);
+}
+.neon-navbar .nav-link {
+  color: #fff;
+  transition: all 0.3s;
+  font-weight: 500;
+}
+.neon-navbar .nav-link:hover {
+  color: #00f7ff;
+  text-shadow: 0px 0px 10px #00f7ff;
+}
+
+/* Hero Section */
+.checkout-hero {
+  background: linear-gradient(135deg, #ff00ff55, #00f7ff55);
+  border-bottom: 2px solid #ff00ff;
+  text-shadow: 0 0 15px #ff00ff, 0 0 25px #00f7ff;
+}
+.checkout-hero h1 {
+  color: #fff;
+}
+.checkout-hero p {
+  color: #ccc;
+}
+
+/* Neon Cards */
+.neon-card {
+  background: rgba(20, 20, 20, 0.8);
+  border: 2px solid transparent;
+  border-radius: 15px;
+  backdrop-filter: blur(12px);
+  box-shadow: 0 0 20px rgba(255, 0, 255, 0.3);
+  transition: all 0.3s;
+}
+.neon-card:hover {
+  border-color: #00f7ff;
+  box-shadow: 0 0 30px #00f7ff, 0 0 50px #ff00ff;
+}
+
+/* Inputs */
+.form-control, .form-select {
+  background: rgba(30, 30, 30, 0.9);
+  border: 1px solid #444;
+  color: #fff;
+  border-radius: 10px;
+  padding: 12px;
+  transition: 0.3s;
+}
+.form-control:focus, .form-select:focus {
+  border-color: #ff00ff;
+  box-shadow: 0 0 15px #ff00ff;
+  background: rgba(40, 40, 40, 0.9);
+  color: #fff;
+}
+
+/* Neon Radio Buttons */
+.neon-radio input[type="radio"] {
+  accent-color: #ff00ff;
+  transform: scale(1.2);
+}
+.neon-radio label {
+  cursor: pointer;
+  transition: color 0.3s, text-shadow 0.3s;
+}
+.neon-radio input[type="radio"]:checked + label {
+  color: #00f7ff;
+  text-shadow: 0px 0px 10px #00f7ff;
+}
+
+/* Neon Button */
+.btn-neon {
+  background: linear-gradient(90deg, #ff00ff, #00f7ff);
+  color: #fff;
+  font-weight: bold;
+  border-radius: 50px;
+  border: none;
+  box-shadow: 0 0 15px #ff00ff, 0 0 25px #00f7ff;
+  transition: all 0.3s ease-in-out;
+}
+.btn-neon:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px #00f7ff, 0 0 35px #ff00ff;
+}
+
+/* Trust Badges */
+.trust-badges img {
+  margin: 0 5px;
+  filter: drop-shadow(0 0 8px #00f7ff);
+  transition: transform 0.3s;
+}
+.trust-badges img:hover {
+  transform: scale(1.2);
+}
+
+/* FAQ Accordion */
+.accordion-button {
+  background: rgba(20, 20, 20, 0.9);
+  color: #fff;
+  border: none;
+  font-weight: 500;
+}
+.accordion-button:not(.collapsed) {
+  background: linear-gradient(90deg, #ff00ff55, #00f7ff55);
+  color: #fff;
+  box-shadow: 0 0 15px #ff00ff;
+}
+.accordion-body {
+  background: rgba(30, 30, 30, 0.8);
+  color: #ccc;
+}
+
+/* Footer */
+.neon-footer {
+  background: rgba(10, 10, 10, 0.9);
+  border-top: 2px solid #ff00ff;
+  text-shadow: 0 0 8px #00f7ff;
+}
+
+/* Animations */
+@keyframes neonFlow {
+  0% { filter: hue-rotate(0deg); }
+  100% { filter: hue-rotate(360deg); }
+}

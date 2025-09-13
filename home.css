@@ -1,0 +1,1579 @@
+/* Navbar Purple Gradient */
+.bg-purple {
+  background: linear-gradient(90deg, #6a11cb, #9a4dff);
+}
+
+/* Hero Section */
+.hero {
+  height: 90vh;
+  background: url("https://images.unsplash.com/photo-1600891964599-f61ba0e24092") center/cover no-repeat;
+}
+
+/* Buttons */
+.btn-gradient {
+  background: linear-gradient(90deg, #6a11cb, #9a4dff);
+  color: #fff;
+  border: none;
+  border-radius: 25px;
+  padding: 10px 25px;
+  transition: 0.3s;
+}
+.btn-gradient:hover {
+  background: linear-gradient(90deg, #9a4dff, #6a11cb);
+  transform: scale(1.05);
+}
+
+/* Card Styling */
+.card {
+  border-radius: 15px;
+  overflow: hidden;
+  transition: transform 0.2s;
+}
+.card:hover {
+  transform: translateY(-5px);
+}
+  
+/* Hero Section */
+.hero {
+  height: 100vh;
+  background: url("https://images.unsplash.com/photo-1504674900247-0877df9cc836") center/cover no-repeat;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero .overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(40, 0, 75, 0.6); /* Purple overlay */
+  z-index: 1;
+}
+
+.hero .container {
+  position: relative;
+  z-index: 2;
+}
+
+.hero h1 {
+  font-size: 3.5rem;
+  text-shadow: 2px 2px 20px rgba(0,0,0,0.7);
+}
+
+.hero h1 .brand {
+  color: #ffcc00;
+  text-shadow: 0px 0px 15px rgba(255, 204, 0, 0.8);
+}
+
+.hero p {
+  font-size: 1.3rem;
+  max-width: 700px;
+  margin: auto;
+  color: #f1f1f1;
+}
+
+.hero .btn-gradient {
+  padding: 12px 30px;
+  font-size: 1.1rem;
+  border-radius: 50px;
+}
+
+.hero .btn-outline-light {
+  padding: 12px 30px;
+  font-size: 1.1rem;
+  border-radius: 50px;
+  border: 2px solid #fff;
+  transition: 0.3s;
+}
+
+.hero .btn-outline-light:hover {
+  background: #fff;
+  color: #6a11cb;
+}
+
+/* Hero Stats */
+.hero-stats h2 {
+  font-size: 2.5rem;
+  color: #ffcc00;
+  text-shadow: 1px 1px 8px rgba(0,0,0,0.5);
+}
+.hero-stats p {
+  margin: 0;
+  font-size: 1rem;
+  color: #ddd;
+}
+
+
+/* Custom Navbar */
+.custom-navbar {
+  background: linear-gradient(90deg, #6a11cb, #2575fc);
+  padding: 12px 20px;
+  box-shadow: 0px 3px 15px rgba(0,0,0,0.25);
+}
+
+/* Brand (Restaurant Name) */
+.custom-navbar .navbar-brand {
+  font-weight: 700;
+  font-size: 1.7rem;
+  color: #fff !important;
+  letter-spacing: 1px;
+  text-shadow: 1px 1px 4px rgba(0,0,0,0.3);
+}
+
+/* Nav Links */
+.custom-navbar .nav-link {
+  color: #f8f8f8 !important;
+  font-size: 1.1rem;
+  margin: 0 14px;
+  position: relative;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+/* Hover underline animation */
+.custom-navbar .nav-link::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: -6px;
+  width: 0;
+  height: 2px;
+  background: #ffcc00;
+  transition: all 0.3s ease;
+  transform: translateX(-50%);
+}
+
+.custom-navbar .nav-link:hover::after {
+  width: 70%;
+}
+
+.custom-navbar .nav-link:hover {
+  color: #ffcc00 !important;
+  transform: translateY(-2px);
+}
+
+/* Buttons */
+.btn-gradient {
+  background: linear-gradient(45deg, #ff512f, #dd2476);
+  border: none;
+  color: white;
+  padding: 8px 22px;
+  border-radius: 30px;
+  font-weight: 600;
+  transition: transform 0.25s, box-shadow 0.25s;
+}
+
+.btn-gradient:hover {
+  transform: translateY(-2px);
+  box-shadow: 0px 6px 15px rgba(0,0,0,0.25);
+}
+
+.btn-outline-light {
+  border-radius: 30px;
+  font-weight: 600;
+  padding: 8px 22px;
+  transition: all 0.3s;
+}
+
+.btn-outline-light:hover {
+  background: #fff;
+  color: #6a11cb !important;
+}
+
+/* Responsive Nav Center Fix */
+@media (max-width: 992px) {
+  .custom-navbar .navbar-collapse {
+    text-align: center;
+  }
+  .custom-navbar .nav-link {
+    margin: 8px 0;
+  }
+}
+
+
+
+/* Navbar Styling */
+.custom-navbar {
+  background: linear-gradient(90deg, #6a11cb, #8e44ad, #9b59b6);
+}
+
+.custom-navbar .nav-link {
+  color: #fff !important;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.custom-navbar .nav-link:hover {
+  color: #ffd700 !important;
+}
+
+.custom-navbar .nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -5px;
+  width: 0;
+  height: 2px;
+  background: #ffd700;
+  transition: width 0.3s;
+}
+
+.custom-navbar .nav-link:hover::after {
+  width: 100%;
+}
+
+/* Gradient Buttons */
+.btn-gradient {
+  background: linear-gradient(45deg, #8e44ad, #6a11cb);
+  border: none;
+  color: #fff;
+  transition: 0.3s;
+}
+
+.btn-gradient:hover {
+  background: linear-gradient(45deg, #6a11cb, #8e44ad);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+/* Search Section */
+.search-bar {
+  background: #f8f9fa;
+}
+
+.search-input input {
+  border-radius: 50px;
+  border: 1px solid #ddd;
+  padding: 10px 15px;
+}
+
+.search-input input:focus {
+  border-color: #8e44ad;
+  box-shadow: 0 0 8px rgba(142, 68, 173, 0.4);
+}
+
+#categoryFilter {
+  border-radius: 50px;
+  border: 1px solid #ddd;
+  padding: 10px;
+}
+
+#categoryFilter:focus {
+  border-color: #8e44ad;
+  box-shadow: 0 0 8px rgba(142, 68, 173, 0.4);
+}
+
+
+
+/* 🚀 Ultra Pro Stylish Deals Section */
+.deals-section {
+  position: relative;
+  padding: 140px 0;
+  background: linear-gradient(-45deg, #0d0d1a, #1a0033, #0f2027, #2c5364);
+  background-size: 400% 400%;
+  animation: gradientBG 10s ease infinite;
+  color: #fff;
+  overflow: hidden;
+  perspective: 1200px;
+}
+
+/* 🎨 Animated Gradient Background */
+@keyframes gradientBG {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* 🌌 Floating Neon Particles */
+.deals-section::before,
+.deals-section::after {
+  content: "";
+  position: absolute;
+  width: 350px;
+  height: 350px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(255,0,255,0.5), transparent 70%);
+  filter: blur(140px);
+  z-index: 0;
+  animation: floatParticles 12s infinite alternate ease-in-out;
+}
+.deals-section::before {
+  top: -120px;
+  left: -120px;
+}
+.deals-section::after {
+  bottom: -150px;
+  right: -150px;
+  background: radial-gradient(circle, rgba(0,255,255,0.5), transparent 70%);
+  animation-delay: 6s;
+}
+@keyframes floatParticles {
+  from { transform: translateY(0) translateX(0) scale(1); }
+  to { transform: translateY(-70px) translateX(60px) scale(1.2); }
+}
+
+/* 🏷️ Section Title */
+.section-title {
+  font-size: 3.5rem;
+  color: #fff;
+  font-weight: 900;
+  text-transform: uppercase;
+  text-align: center;
+  letter-spacing: 2px;
+  text-shadow: 0 0 15px #ff00ff, 0 0 40px #00eaff, 0 0 70px #ff00ff;
+  position: relative;
+  z-index: 1;
+  animation: glowPulse 2.5s infinite alternate;
+}
+@keyframes glowPulse {
+  from { text-shadow: 0 0 20px #ff00ff, 0 0 40px #00eaff; }
+  to { text-shadow: 0 0 40px #00eaff, 0 0 80px #ff00ff; }
+}
+
+/* 🎴 Deal Card Styling */
+.deal-card {
+  background: rgba(255, 255, 255, 0.06);
+  border-radius: 22px;
+  border: 1px solid rgba(255,255,255,0.15);
+  box-shadow: 0 0 25px rgba(0, 255, 255, 0.25), inset 0 0 15px rgba(255, 0, 255, 0.1);
+  backdrop-filter: blur(20px);
+  transition: all 0.5s ease;
+  position: relative;
+  overflow: hidden;
+  z-index: 1;
+  transform-style: preserve-3d;
+}
+.deal-card:hover {
+  transform: translateY(-20px) rotate3d(1,1,0,10deg) scale(1.05);
+  box-shadow: 0 0 40px rgba(255,0,255,0.6), 0 0 70px rgba(0,255,200,0.4);
+}
+
+/* 🖼️ Image Hover Effect */
+.img-wrapper {
+  position: relative;
+  overflow: hidden;
+  border-radius: 22px 22px 0 0;
+}
+.img-wrapper img {
+  width: 100%;
+  transition: transform 0.8s cubic-bezier(0.23, 1, 0.32, 1);
+}
+.deal-card:hover .img-wrapper img {
+  transform: scale(1.25) rotate(4deg);
+}
+
+/* ✨ Overlay Shine */
+.img-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(120deg, rgba(255,255,255,0.25) 0%, transparent 70%);
+  opacity: 0;
+  transition: opacity 0.5s ease;
+}
+.deal-card:hover .img-overlay {
+  opacity: 1;
+}
+
+/* 📝 Card Text */
+.card-body h5 {
+  color: #fff;
+  font-weight: 800;
+  margin-bottom: 12px;
+  text-shadow: 0 0 12px rgba(255,255,255,0.9);
+  letter-spacing: 1px;
+}
+.card-body p {
+  color: #ccc;
+  font-size: 1.05rem;
+  line-height: 1.6;
+}
+.text-purple {
+  color: #ff00ff;
+  font-weight: bold;
+  text-shadow: 0 0 15px #ff00ff, 0 0 30px #00eaff;
+}
+
+/* 🔘 Futuristic Button */
+.btn-gradient {
+  background: linear-gradient(135deg, #ff00cc, #3333ff, #00eaff);
+  background-size: 300% 300%;
+  color: #fff;
+  font-weight: 700;
+  border: none;
+  border-radius: 50px;
+  padding: 12px 28px;
+  margin-top: 12px;
+  box-shadow: 0 0 20px rgba(255,0,255,0.5), 0 0 40px rgba(0,255,255,0.4);
+  transition: all 0.45s ease;
+  animation: btnGlow 5s linear infinite;
+}
+.btn-gradient:hover {
+  background-position: 100% 0;
+  box-shadow: 0 0 35px rgba(0,255,200,0.9), 0 0 70px rgba(255,0,255,0.8);
+  transform: scale(1.12) rotate(-2deg);
+}
+@keyframes btnGlow {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+
+
+.hero {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: 
+    linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.7)),
+    url("bg.jpg")
+    no-repeat center center/cover;
+  background-attachment: fixed; /* Parallax effect */
+  color: #fff;
+  overflow: hidden;
+}
+
+/* Glassy animated overlay */
+.hero .overlay {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at top left, rgba(155, 0, 255, 0.4), transparent 60%),
+              radial-gradient(circle at bottom right, rgba(255, 0, 195, 0.4), transparent 60%);
+  backdrop-filter: blur(6px);
+  z-index: 1;
+  animation: bgGlow 8s infinite alternate;
+}
+
+@keyframes bgGlow {
+  0% { opacity: 0.6; }
+  100% { opacity: 0.9; }
+}
+
+.hero .container {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  animation: fadeIn 2s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.hero .brand {
+  color: #ffccff;
+  font-weight: bold;
+  text-shadow: 0 0 20px rgba(255, 0, 255, 0.9),
+               0 0 40px rgba(155, 0, 255, 0.6);
+  letter-spacing: 2px;
+}
+
+/* Gradient glass button */
+.btn-gradient {
+  background: linear-gradient(135deg, #9b00ff, #ff00c3, #ff6600);
+  border: none;
+  color: #fff;
+  font-weight: 700;
+  padding: 14px 36px;
+  border-radius: 50px;
+  box-shadow: 0 0 20px rgba(255, 0, 255, 0.6);
+  transition: all 0.4s ease;
+  backdrop-filter: blur(4px);
+}
+
+.btn-gradient:hover {
+  transform: scale(1.08) rotate(-1deg);
+  box-shadow: 0 0 35px rgba(255, 0, 255, 0.9);
+}
+
+/* Stats numbers */
+.hero-stats h2 {
+  font-size: 2.8rem;
+  color: #ffccff;
+  text-shadow: 0 0 15px rgba(255, 0, 255, 0.9),
+               0 0 30px rgba(255, 0, 195, 0.7);
+  animation: pulse 3s infinite;
+}
+
+.hero-stats p {
+  font-size: 1.1rem;
+  letter-spacing: 1px;
+  opacity: 0.95;
+}
+
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.08); }
+  100% { transform: scale(1); }
+}
+
+
+/* 🍕 Pizza Section Advanced */
+.pizza-section {
+  position: relative;
+  padding: 100px 0;
+  background: linear-gradient(-45deg, #1e0033, #2a0845, #0f0c29, #302b63);
+  background-size: 400% 400%;
+  animation: gradientBG 12s ease infinite;
+  overflow: hidden;
+}
+
+/* Neon Glowing Title */
+.pizza-section .section-title {
+  font-size: 3rem;
+  font-weight: 900;
+  color: #fff;
+  text-shadow: 0 0 20px #ff0080, 0 0 40px #00eaff;
+  animation: glowPulse 2s infinite alternate;
+}
+
+/* Pizza Card Equal Height */
+.pizza-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100%;
+  min-height: 450px; /* ✅ Sab cards equal honge */
+}
+
+/* Image Wrapper (fixed height) */
+.img-wrapper {
+  position: relative;
+  height: 220px;
+  border-radius: 20px 20px 0 0;
+  overflow: hidden;
+}
+.img-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* ✅ image stretch nahi hogi, perfect fit hoga */
+  transition: transform 0.6s ease;
+}
+.pizza-card:hover .img-wrapper img {
+  transform: scale(1.15) rotate(3deg);
+}
+
+/* Ingredients */
+.ingredients {
+  font-size: 0.9rem;
+  color: #bbb;
+  margin-bottom: 10px;
+  font-style: italic;
+}
+
+
+/* Card Text */
+.pizza-card h5 {
+  color: #fff;
+  font-weight: 700;
+  text-shadow: 0 0 12px rgba(255,255,255,0.9);
+}
+.pizza-card p {
+  color: #ddd;
+}
+.text-purple {
+  color: #ff00ff;
+  text-shadow: 0 0 12px #ff00ff, 0 0 25px #00eaff;
+}
+
+/* Button */
+.btn-gradient {
+  background: linear-gradient(90deg, #ff00cc, #3333ff, #00eaff);
+  color: #fff;
+  border: none;
+  border-radius: 50px;
+  padding: 10px 20px;
+  font-weight: 600;
+  box-shadow: 0 0 20px rgba(255,0,255,0.5);
+  transition: all 0.4s ease;
+}
+.btn-gradient:hover {
+  background: linear-gradient(90deg, #00eaff, #ff00cc, #3333ff);
+  transform: scale(1.1);
+  box-shadow: 0 0 35px rgba(0,255,200,0.8), 0 0 55px rgba(255,0,255,0.6);
+}
+
+
+/* Pizza Section Cards */
+.pizza-card {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(15px);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+.pizza-card:hover {
+  transform: translateY(-12px) scale(1.03);
+  box-shadow: 0 15px 50px rgba(255, 0, 200, 0.4);
+}
+
+/* Image */
+.img-wrapper {
+  position: relative;
+  height: 220px;
+  overflow: hidden;
+}
+.img-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+.pizza-card:hover .img-wrapper img {
+  transform: scale(1.15) rotate(3deg);
+}
+.img-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(120deg, rgba(255,255,255,0.25), transparent 70%);
+  opacity: 0;
+  transition: opacity 0.5s ease;
+}
+.pizza-card:hover .img-overlay {
+  opacity: 1;
+}
+
+/* Card Body */
+.card-body {
+  padding: 20px;
+  flex: 1; /* ✅ Equal height ensure karega */
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background: rgba(0,0,0,0.3);
+}
+.card-title {
+  font-size: 1.3rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+  color: #fff;
+  text-shadow: 0 0 8px rgba(255,255,255,0.6);
+}
+.ingredients {
+  font-size: 0.9rem;
+  color: #ccc;
+  margin-bottom: 12px;
+  font-style: italic;
+}
+.price {
+  font-size: 1.1rem;
+  margin-bottom: 15px;
+  color: #ff00ff;
+  text-shadow: 0 0 10px #ff00ff, 0 0 20px #00eaff;
+}
+
+
+
+/* 🔥 Deals Section Cards (Same as Pizza) */
+.deal-card {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(15px);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+.deal-card:hover {
+  transform: translateY(-12px) scale(1.03);
+  box-shadow: 0 15px 50px rgba(255, 0, 200, 0.4);
+}
+
+/* Image (same as pizza) */
+.deal-card .img-wrapper {
+  position: relative;
+  height: 220px;
+  overflow: hidden;
+}
+.deal-card .img-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+.deal-card:hover .img-wrapper img {
+  transform: scale(1.15) rotate(3deg);
+}
+.deal-card .img-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(120deg, rgba(255,255,255,0.25), transparent 70%);
+  opacity: 0;
+  transition: opacity 0.5s ease;
+}
+.deal-card:hover .img-overlay {
+  opacity: 1;
+}
+
+/* Card Body */
+.deal-card .card-body {
+  padding: 20px;
+  flex: 1; /* ✅ Equal height ensure karega */
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background: rgba(0,0,0,0.3);
+}
+.deal-card .card-title {
+  font-size: 1.3rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+  color: #fff;
+  text-shadow: 0 0 8px rgba(255,255,255,0.6);
+}
+.deal-card .card-text {
+  font-size: 0.9rem;
+  color: #ccc;
+  margin-bottom: 12px;
+  font-style: italic;
+}
+.deal-card .fw-bold {
+  font-size: 1.1rem;
+  margin-bottom: 15px;
+  color: #ff00ff;
+  text-shadow: 0 0 10px #ff00ff, 0 0 20px #00eaff;
+}
+
+
+/* 🌈 Ultra Background Gradient Animation */
+.deals-section,
+.pizza-section {
+  position: relative;
+  padding: 120px 0;
+  background: linear-gradient(-45deg, #0f0c29, #302b63, #24243e, #1b1b2f);
+  background-size: 400% 400%;
+  animation: gradientFlow 12s ease infinite;
+  color: #fff;
+  overflow: hidden;
+}
+@keyframes gradientFlow {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* ✨ Floating Neon Particles */
+.deals-section::before,
+.deals-section::after,
+.pizza-section::before,
+.pizza-section::after {
+  content: "";
+  position: absolute;
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(255, 0, 255, 0.6), transparent 70%);
+  filter: blur(120px);
+  z-index: 0;
+  animation: floatGlow 10s infinite alternate ease-in-out;
+}
+.deals-section::after,
+.pizza-section::after {
+  bottom: -120px;
+  right: -120px;
+  background: radial-gradient(circle, rgba(0, 255, 255, 0.6), transparent 70%);
+  animation-delay: 5s;
+}
+@keyframes floatGlow {
+  from { transform: translateY(0) translateX(0); }
+  to { transform: translateY(-60px) translateX(40px); }
+}
+
+/* 🏷️ Section Title */
+.section-title {
+  font-size: 3rem;
+  font-weight: 900;
+  color: #fff;
+  text-align: center;
+  margin-bottom: 3rem;
+  text-shadow: 0 0 25px #ff00ff, 0 0 45px #00eaff;
+  animation: glowPulse 2s infinite alternate;
+  position: relative;
+  z-index: 1;
+}
+@keyframes glowPulse {
+  from { text-shadow: 0 0 15px #ff00ff, 0 0 30px #00eaff; }
+  to { text-shadow: 0 0 35px #00eaff, 0 0 55px #ff00ff; }
+}
+
+/* 🎴 Card Shared Styling (Pizza + Deals) */
+.pizza-card,
+.deal-card {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  box-shadow: 0 8px 35px rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(18px);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  transition: all 0.4s ease;
+  position: relative;
+  z-index: 1;
+}
+.pizza-card:hover,
+.deal-card:hover {
+  transform: translateY(-15px) scale(1.04);
+  box-shadow: 0 15px 60px rgba(255, 0, 200, 0.5), 0 0 50px rgba(0, 255, 255, 0.4);
+}
+
+/* 🖼️ Image Wrapper */
+.pizza-card .img-wrapper,
+.deal-card .img-wrapper {
+  position: relative;
+  height: 220px;
+  overflow: hidden;
+}
+.pizza-card .img-wrapper img,
+.deal-card .img-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+.pizza-card:hover .img-wrapper img,
+.deal-card:hover .img-wrapper img {
+  transform: scale(1.2) rotate(3deg);
+}
+.img-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(120deg, rgba(255,255,255,0.25), transparent 70%);
+  opacity: 0;
+  transition: opacity 0.5s ease;
+}
+.pizza-card:hover .img-overlay,
+.deal-card:hover .img-overlay {
+  opacity: 1;
+}
+
+/* 📑 Card Body */
+.pizza-card .card-body,
+.deal-card .card-body {
+  padding: 20px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background: rgba(0,0,0,0.35);
+}
+.pizza-card h5,
+.deal-card h5 {
+  font-size: 1.4rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+  color: #fff;
+  text-shadow: 0 0 12px rgba(255,255,255,0.7);
+}
+.pizza-card p,
+.deal-card p {
+  font-size: 0.95rem;
+  color: #ddd;
+  margin-bottom: 12px;
+}
+.text-purple {
+  color: #ff00ff;
+  font-weight: bold;
+  text-shadow: 0 0 12px #ff00ff, 0 0 25px #00eaff;
+}
+
+/* 🔘 Buttons */
+.btn-gradient {
+  background: linear-gradient(90deg, #ff00cc, #3333ff, #00eaff);
+  color: #fff;
+  font-weight: 600;
+  border: none;
+  border-radius: 50px;
+  padding: 12px 25px;
+  margin-top: 10px;
+  box-shadow: 0 0 20px rgba(255,0,255,0.5);
+  transition: all 0.4s ease;
+  cursor: pointer;
+}
+.btn-gradient:hover {
+  background: linear-gradient(90deg, #00eaff, #ff00cc, #3333ff);
+  box-shadow: 0 0 35px rgba(0,255,200,0.8), 0 0 55px rgba(255,0,255,0.6);
+  transform: scale(1.1);
+}
+
+
+
+/* 🍔 Burgers Section (same as Pizza & Deals) */
+#burgers {
+  position: relative;
+  padding: 120px 0;
+  background: linear-gradient(-45deg, #0f0c29, #302b63, #24243e, #1b1b2f);
+  background-size: 400% 400%;
+  animation: gradientFlow 12s ease infinite;
+  color: #fff;
+  overflow: hidden;
+  z-index: 1;
+}
+
+#burgers::before,
+#burgers::after {
+  content: "";
+  position: absolute;
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(255, 0, 255, 0.6), transparent 70%);
+  filter: blur(120px);
+  z-index: 0;
+  animation: floatGlow 10s infinite alternate ease-in-out;
+}
+#burgers::after {
+  bottom: -120px;
+  right: -120px;
+  background: radial-gradient(circle, rgba(0, 255, 255, 0.6), transparent 70%);
+  animation-delay: 5s;
+}
+
+/* Section Title */
+#burgers .section-title {
+  font-size: 3rem;
+  font-weight: 900;
+  color: #fff;
+  text-align: center;
+  margin-bottom: 3rem;
+  text-shadow: 0 0 25px #ff00ff, 0 0 45px #00eaff;
+  animation: glowPulse 2s infinite alternate;
+  position: relative;
+  z-index: 1;
+}
+
+/* Burger Cards (same look as pizza-card & deal-card) */
+.burger-card {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  box-shadow: 0 8px 35px rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(18px);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  transition: all 0.4s ease;
+  position: relative;
+  z-index: 1;
+}
+.burger-card:hover {
+  transform: translateY(-15px) scale(1.04);
+  box-shadow: 0 15px 60px rgba(255, 0, 200, 0.5), 0 0 50px rgba(0, 255, 255, 0.4);
+}
+
+/* Image */
+.burger-card .img-wrapper {
+  position: relative;
+  height: 220px;
+  overflow: hidden;
+}
+.burger-card .img-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+.burger-card:hover .img-wrapper img {
+  transform: scale(1.2) rotate(3deg);
+}
+.burger-card .img-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(120deg, rgba(255,255,255,0.25), transparent 70%);
+  opacity: 0;
+  transition: opacity 0.5s ease;
+}
+.burger-card:hover .img-overlay {
+  opacity: 1;
+}
+
+/* Card Body */
+.burger-card .card-body {
+  padding: 20px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background: rgba(0,0,0,0.35);
+}
+.burger-card h5 {
+  font-size: 1.4rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+  color: #fff;
+  text-shadow: 0 0 12px rgba(255,255,255,0.7);
+}
+.burger-card p {
+  font-size: 0.95rem;
+  color: #ddd;
+  margin-bottom: 12px;
+}
+.burger-card .fw-bold {
+  color: #ff00ff;
+  font-weight: bold;
+  text-shadow: 0 0 12px #ff00ff, 0 0 25px #00eaff;
+}
+
+/* Button */
+.burger-card .btn-gradient {
+  background: linear-gradient(90deg, #ff00cc, #3333ff, #00eaff);
+  color: #fff;
+  font-weight: 600;
+  border: none;
+  border-radius: 50px;
+  padding: 12px 25px;
+  margin-top: 10px;
+  box-shadow: 0 0 20px rgba(255,0,255,0.5);
+  transition: all 0.4s ease;
+  cursor: pointer;
+}
+.burger-card .btn-gradient:hover {
+  background: linear-gradient(90deg, #00eaff, #ff00cc, #3333ff);
+  box-shadow: 0 0 35px rgba(0,255,200,0.8), 0 0 55px rgba(255,0,255,0.6);
+  transform: scale(1.1);
+}
+
+
+
+/* 🍟 Fries Section (same style as Pizza, Deals, Burgers) */
+#fries {
+  position: relative;
+  padding: 120px 0;
+  background: linear-gradient(-45deg, #1a1a2e, #16213e, #0f3460, #533483);
+  background-size: 400% 400%;
+  animation: gradientFlow 12s ease infinite;
+  color: #fff;
+  overflow: hidden;
+  z-index: 1;
+}
+
+#fries::before,
+#fries::after {
+  content: "";
+  position: absolute;
+  width: 280px;
+  height: 280px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(255, 255, 0, 0.5), transparent 70%);
+  filter: blur(120px);
+  z-index: 0;
+  animation: floatGlow 10s infinite alternate ease-in-out;
+}
+#fries::after {
+  bottom: -120px;
+  right: -120px;
+  background: radial-gradient(circle, rgba(255, 165, 0, 0.5), transparent 70%);
+  animation-delay: 5s;
+}
+
+/* Section Title */
+#fries .section-title {
+  font-size: 3rem;
+  font-weight: 900;
+  color: #fff;
+  text-align: center;
+  margin-bottom: 3rem;
+  text-shadow: 0 0 25px #FFD700, 0 0 45px #FFA500;
+  animation: glowPulse 2s infinite alternate;
+  position: relative;
+  z-index: 1;
+}
+
+/* Fries Cards (same style as pizza-card & burger-card) */
+.fries-card {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  box-shadow: 0 8px 35px rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(18px);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  transition: all 0.4s ease;
+  position: relative;
+  z-index: 1;
+}
+.fries-card:hover {
+  transform: translateY(-15px) scale(1.04);
+  box-shadow: 0 15px 60px rgba(255, 255, 0, 0.6), 0 0 50px rgba(255, 165, 0, 0.5);
+}
+
+/* Image */
+.fries-card .img-wrapper {
+  position: relative;
+  height: 220px;
+  overflow: hidden;
+}
+.fries-card .img-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+.fries-card:hover .img-wrapper img {
+  transform: scale(1.2) rotate(3deg);
+}
+.fries-card .img-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(120deg, rgba(255,255,255,0.25), transparent 70%);
+  opacity: 0;
+  transition: opacity 0.5s ease;
+}
+.fries-card:hover .img-overlay {
+  opacity: 1;
+}
+
+/* Card Body */
+.fries-card .card-body {
+  padding: 20px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background: rgba(0,0,0,0.35);
+}
+.fries-card h5 {
+  font-size: 1.4rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+  color: #fff;
+  text-shadow: 0 0 12px rgba(255,255,255,0.7);
+}
+.fries-card p {
+  font-size: 0.95rem;
+  color: #ddd;
+  margin-bottom: 12px;
+}
+.fries-card .fw-bold {
+  color: #FFD700;
+  font-weight: bold;
+  text-shadow: 0 0 12px #FFD700, 0 0 25px #FFA500;
+}
+
+/* Button */
+.fries-card .btn-gradient {
+  background: linear-gradient(90deg, #FFD700, #FFA500, #FF4500);
+  color: #fff;
+  font-weight: 600;
+  border: none;
+  border-radius: 50px;
+  padding: 12px 25px;
+  margin-top: 10px;
+  box-shadow: 0 0 20px rgba(255,165,0,0.5);
+  transition: all 0.4s ease;
+  cursor: pointer;
+}
+.fries-card .btn-gradient:hover {
+  background: linear-gradient(90deg, #FF4500, #FFA500, #FFD700);
+  box-shadow: 0 0 35px rgba(255,255,0,0.8), 0 0 55px rgba(255,165,0,0.6);
+  transform: scale(1.1);
+}
+
+
+/* 🥤 Drinks Section (Same style as Pizza, Deals, Fries, Burgers) */
+.drinks-section {
+  position: relative;
+  padding: 120px 0;
+  background: linear-gradient(-45deg, #0f0c29, #302b63, #24243e, #1b1b2f);
+  background-size: 400% 400%;
+  animation: gradientFlow 12s ease infinite;
+  color: #fff;
+  overflow: hidden;
+}
+
+/* Floating neon particles */
+.drinks-section::before,
+.drinks-section::after {
+  content: "";
+  position: absolute;
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(255, 0, 255, 0.6), transparent 70%);
+  filter: blur(120px);
+  z-index: 0;
+  animation: floatGlow 10s infinite alternate ease-in-out;
+}
+.drinks-section::after {
+  bottom: -120px;
+  right: -120px;
+  background: radial-gradient(circle, rgba(0, 255, 255, 0.6), transparent 70%);
+  animation-delay: 5s;
+}
+
+/* Section title */
+.drinks-section .section-title {
+  font-size: 3rem;
+  font-weight: 900;
+  color: #fff;
+  text-align: center;
+  margin-bottom: 3rem;
+  text-shadow: 0 0 25px #ff00ff, 0 0 45px #00eaff;
+  animation: glowPulse 2s infinite alternate;
+  position: relative;
+  z-index: 1;
+}
+
+/* Drink Card */
+.drink-card {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  box-shadow: 0 8px 35px rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(18px);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  transition: all 0.4s ease;
+  position: relative;
+  z-index: 1;
+}
+.drink-card:hover {
+  transform: translateY(-15px) scale(1.04);
+  box-shadow: 0 15px 60px rgba(255, 0, 200, 0.5), 
+              0 0 50px rgba(0, 255, 255, 0.4);
+}
+
+/* Image Wrapper */
+.drink-card .img-wrapper {
+  position: relative;
+  height: 220px;
+  overflow: hidden;
+}
+.drink-card .img-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+.drink-card:hover .img-wrapper img {
+  transform: scale(1.2) rotate(3deg);
+}
+.drink-card .img-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(120deg, rgba(255,255,255,0.25), transparent 70%);
+  opacity: 0;
+  transition: opacity 0.5s ease;
+}
+.drink-card:hover .img-overlay {
+  opacity: 1;
+}
+
+/* Card Body */
+.drink-card .card-body {
+  padding: 20px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background: rgba(0,0,0,0.35);
+}
+.drink-card h5 {
+  font-size: 1.4rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+  color: #fff;
+  text-shadow: 0 0 12px rgba(255,255,255,0.7);
+}
+.drink-card p {
+  font-size: 0.95rem;
+  color: #ddd;
+  margin-bottom: 12px;
+}
+.drink-card .fw-bold {
+  color: #ff00ff;
+  font-weight: bold;
+  text-shadow: 0 0 12px #ff00ff, 0 0 25px #00eaff;
+}
+
+/* Button */
+.drinks-section .btn-gradient {
+  background: linear-gradient(90deg, #ff00cc, #3333ff, #00eaff);
+  color: #fff;
+  font-weight: 600;
+  border: none;
+  border-radius: 50px;
+  padding: 12px 25px;
+  margin-top: 10px;
+  box-shadow: 0 0 20px rgba(255,0,255,0.5);
+  transition: all 0.4s ease;
+  cursor: pointer;
+}
+.drinks-section .btn-gradient:hover {
+  background: linear-gradient(90deg, #00eaff, #ff00cc, #3333ff);
+  box-shadow: 0 0 35px rgba(0,255,200,0.8), 0 0 55px rgba(255,0,255,0.6);
+  transform: scale(1.1);
+}
+
+/* Animations Reuse */
+@keyframes gradientFlow {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+@keyframes floatGlow {
+  from { transform: translateY(0) translateX(0); }
+  to { transform: translateY(-60px) translateX(40px); }
+}
+@keyframes glowPulse {
+  from { text-shadow: 0 0 15px #ff00ff, 0 0 30px #00eaff; }
+  to { text-shadow: 0 0 35px #00eaff, 0 0 55px #ff00ff; }
+}
+
+/* 🍨 Desserts Section */
+.desserts-section {
+  position: relative;
+  padding: 120px 0;
+  background: linear-gradient(-45deg, #0f0c29, #302b63, #24243e, #1b1b2f);
+  background-size: 400% 400%;
+  animation: gradientFlow 12s ease infinite;
+  color: #fff;
+  overflow: hidden;
+}
+
+/* Floating neon particles */
+.desserts-section::before,
+.desserts-section::after {
+  content: "";
+  position: absolute;
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(255, 0, 255, 0.6), transparent 70%);
+  filter: blur(120px);
+  z-index: 0;
+  animation: floatGlow 10s infinite alternate ease-in-out;
+}
+.desserts-section::after {
+  bottom: -120px;
+  right: -120px;
+  background: radial-gradient(circle, rgba(0, 255, 255, 0.6), transparent 70%);
+  animation-delay: 5s;
+}
+
+/* Section Title */
+.desserts-section .section-title {
+  font-size: 3rem;
+  font-weight: 900;
+  color: #fff;
+  text-shadow: 0 0 25px #ff00ff, 0 0 45px #00eaff;
+  animation: glowPulse 2s infinite alternate;
+  position: relative;
+  z-index: 1;
+}
+
+/* Dessert Card */
+.dessert-card {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  box-shadow: 0 8px 35px rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(18px);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  transition: all 0.4s ease;
+  position: relative;
+  z-index: 1;
+}
+.dessert-card:hover {
+  transform: translateY(-15px) scale(1.04);
+  box-shadow: 0 15px 60px rgba(255, 0, 200, 0.5),
+              0 0 50px rgba(0, 255, 255, 0.4);
+}
+
+/* Image */
+.dessert-card .img-wrapper {
+  position: relative;
+  height: 220px;
+  overflow: hidden;
+}
+.dessert-card .img-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+.dessert-card:hover .img-wrapper img {
+  transform: scale(1.2) rotate(3deg);
+}
+.dessert-card .img-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(120deg, rgba(255,255,255,0.25), transparent 70%);
+  opacity: 0;
+  transition: opacity 0.5s ease;
+}
+.dessert-card:hover .img-overlay {
+  opacity: 1;
+}
+
+/* Card Body */
+.dessert-card .card-body {
+  padding: 20px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background: rgba(0,0,0,0.35);
+}
+.dessert-card h5 {
+  font-size: 1.4rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+  color: #fff;
+  text-shadow: 0 0 12px rgba(255,255,255,0.7);
+}
+.dessert-card p {
+  font-size: 0.95rem;
+  color: #ddd;
+  margin-bottom: 12px;
+}
+.dessert-card .fw-bold {
+  color: #ff00ff;
+  font-weight: bold;
+  text-shadow: 0 0 12px #ff00ff, 0 0 25px #00eaff;
+}
+
+/* Button */
+.desserts-section .btn-gradient {
+  background: linear-gradient(90deg, #ff00cc, #3333ff, #00eaff);
+  color: #fff;
+  font-weight: 600;
+  border: none;
+  border-radius: 50px;
+  padding: 12px 25px;
+  margin-top: 10px;
+  box-shadow: 0 0 20px rgba(255,0,255,0.5);
+  transition: all 0.4s ease;
+  cursor: pointer;
+}
+.desserts-section .btn-gradient:hover {
+  background: linear-gradient(90deg, #00eaff, #ff00cc, #3333ff);
+  box-shadow: 0 0 35px rgba(0,255,200,0.8),
+              0 0 55px rgba(255,0,255,0.6);
+  transform: scale(1.1);
+}
+
+
+/* Glassmorphism Navbar */
+.ultra-nav {
+  background: rgba(25, 25, 35, 0.6);
+  backdrop-filter: blur(14px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  transition: all 0.3s ease;
+}
+.ultra-nav:hover {
+  background: rgba(25, 25, 35, 0.85);
+}
+
+/* Logo Gradient */
+.text-gradient {
+  background: linear-gradient(45deg, #ff6ec4, #7873f5);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Navbar Links */
+.nav-link {
+  color: #eee !important;
+  font-weight: 600;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  position: relative;
+  padding: 8px 14px;
+  border-radius: 12px;
+}
+.nav-link:hover {
+  background: rgba(255, 255, 255, 0.08);
+  color: #ff9ff3 !important;
+  transform: translateY(-2px);
+}
+.nav-link.active {
+  color: #ff9ff3 !important;
+  background: rgba(255, 255, 255, 0.1);
+}
+
+/* Cart Badge */
+.cart-badge {
+  font-size: 0.75rem;
+  padding: 4px 8px;
+  background: linear-gradient(45deg, #ff6ec4, #7873f5);
+  color: white;
+  border-radius: 12px;
+  font-weight: 700;
+  position: absolute;
+  top: -6px;
+  right: -12px;
+  box-shadow: 0 0 10px rgba(255, 0, 150, 0.6);
+}
+
+/* Auth Buttons (Login / Signup) */
+.btn-auth {
+  padding: 8px 18px;
+  font-weight: 600;
+  border-radius: 25px;
+  transition: all 0.3s ease-in-out;
+  font-size: 0.95rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 110px; /* Equal width */
+  text-align: center;
+}
+
+/* Login Outline */
+.btn-outline {
+  border: 2px solid #ff9ff3;
+  color: #ff9ff3;
+  background: transparent;
+}
+.btn-outline:hover {
+  background: #ff9ff3;
+  color: #fff;
+  transform: scale(1.05);
+}
+
+/* Signup Gradient */
+.btn-fill {
+  background: linear-gradient(45deg, #ff6ec4, #7873f5);
+  color: #fff;
+  border: none;
+}
+.btn-fill:hover {
+  opacity: 0.9;
+  transform: scale(1.05);
+  box-shadow: 0 0 15px rgba(120, 115, 245, 0.6);
+}
+
+
+
+.user-badge {
+  width: 35px; height: 35px;
+  border-radius: 50%;
+  background: linear-gradient(45deg, #ff6ec4, #7873f5);
+  display: flex; align-items: center; justify-content: center;
+  color: #fff; font-weight: bold;
+}
